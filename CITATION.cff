@@ -1,0 +1,31 @@
+# GitHub renders a "Cite this repository" button when this file is present.
+# Schema reference: https://citation-file-format.github.io/
+
+cff-version: 1.2.0
+message: "If you use this Study Guide, please cite it as below."
+title: "Python & Quantitative Foundations for Biotechnology Research Modeling"
+abstract: >
+  A beginner-to-advanced Study Guide that takes a learner from zero Python and
+  zero quantitative background to a working differential-expression pipeline,
+  organized as a multi-file GitHub-Flavored-Markdown repository and anchored
+  around one recurring simulated RNA-seq dataset.
+type: educational
+authors:
+  - name: "Biju K Mathew"
+    email: "bkmathewbm@gmail.com"
+version: "1.0"
+date-released: "2026-05-18"
+license: "CC-BY-4.0"
+keywords:
+  - python
+  - numpy
+  - pandas
+  - matplotlib
+  - linear algebra
+  - statistics
+  - rna-seq
+  - differential expression
+  - biotechnology
+  - bioinformatics
+  - study guide
+  - education
